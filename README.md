@@ -2,4 +2,4 @@
 
 This project is a copy of Rishat Talukder
 
-<a harf="https://github.com/RishatTalukder"> </a>
+https://github.com/RishatTalukder
